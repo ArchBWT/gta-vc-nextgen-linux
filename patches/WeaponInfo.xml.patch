@@ -1,0 +1,11 @@
+--- a/common/data/WeaponInfo.xml
++++ b/common/data/WeaponInfo.xml
+@@ -411,7 +411,7 @@
+ 		</data>
+ 
+ 		<assets model="w_uzi">
+-			<anim group="gun@uzi" meleegroup1="firearm_core"/>
++			<anim group="gun@tec9" meleegroup1="firearm_core"/>
+ 
+ 			<effects>
+ 				<muzzle fx="muz_smg"/>

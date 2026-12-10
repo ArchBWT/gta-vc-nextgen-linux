@@ -1,0 +1,7 @@
+-norestrictions
+-nomemrestrict
+-percentvidmem 100
+-width 3840
+-height 2160
+-refreshrate 60
+-fullscreen

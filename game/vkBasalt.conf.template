@@ -1,0 +1,21 @@
+# GTA Vice City Nextgen Edition — Native Linux vkBasalt preset
+# Press Home in-game to toggle effects on/off and compare live.
+
+effects = smaa:colourfulness
+toggleKey = Home
+enableOnLaunch = True
+
+# Built-in SMAA (clean anti-aliasing on real edges only, no grain or blur)
+smaaEdgeDetection = luma
+smaaThreshold = 0.08
+smaaMaxSearchSteps = 32
+smaaMaxSearchStepsDiag = 16
+smaaCornerRounding = 25
+
+# ReShade shader paths (no spaces — vkBasalt strips spaces from paths!)
+reshadeTexturePath = {{SHADERS_DIR}}/Textures
+reshadeIncludePath = {{SHADERS_DIR}}/Shaders
+
+colourfulness = {{SHADERS_DIR}}/Shaders/Colourfulness.fx
+magicbloom = {{SHADERS_DIR}}/Shaders/MagicBloom.fx
+filmicpass = {{SHADERS_DIR}}/Shaders/FilmicPass.fx

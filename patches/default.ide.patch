@@ -1,0 +1,11 @@
+--- a/common/data/default.ide
++++ b/common/data/default.ide
+@@ -54,7 +54,7 @@
+ w_shotgun, 		w_shotgun, 		gun@shotgun, 		1, 	50, 	0
+ 
+ # sub-machineguns
+-w_uzi, 			w_uzi, 			gun@uzi, 		1, 	30, 	0
++w_uzi, 			w_uzi, 			gun@tec9, 		1, 	30, 	0
+ w_mp5, 			w_mp5, 			gun@mp5k, 		1, 	30, 	0
+ w_uzi2,			w_uzi2,			gun@mp5k,		1,	50,	    0
+ w_tec9, 		w_tec9, 		gun@tec9, 		1, 	30, 	0
